@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agenda de Eventos - Escola Futuro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo-container">
+      <img src="imagens/logo.png" alt="Logo Escola Futuro" class="logo">
+      <h1>Escola Futuro</h1>
+    </div>
+    <nav>
+      <a href="#eventos">Eventos</a>
+      <a href="#inscricao">Inscrição</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="proximo-evento">
+      <h2>Próximo Evento Em:</h2>
+      <div id="contador">Carregando contador...</div>
+    </section>
+
+    <section id="eventos">
+      <h2>Agenda de Eventos</h2>
+      <div class="controles">
+        <input type="text" id="campo-busca" placeholder="Pesquisar evento...">
+        <div class="filtros">
+          <button class="btn-filtro active" data-categoria="Todos">Todos</button>
+          <button class="btn-filtro" data-categoria="Esportes">Esportes</button>
+          <button class="btn-filtro" data-categoria="Educação">Educação</button>
+          <button class="btn-filtro" data-categoria="Cultura">Cultura</button>
+          <button class="btn-filtro" data-categoria="Tecnologia">Tecnologia</button>
+        </div>
+      </div>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Evento</th>
+            <th>Categoria</th>
+            <th>Data</th>
+            <th>Horário</th>
+            <th>Local</th>
+            <th>Ações</th>
+          </tr>
+        </thead>
+        <tbody id="tabela-eventos">
+          <!-- Gerado via JavaScript -->
+        </tbody>
+      </table>
+    </section>
+
+    <aside id="modal-detalhes" class="hidden">
+      <div class="modal-conteudo">
+        <h3 id="modal-titulo"></h3>
+        <p id="modal-descricao"></p>
+        <button id="btn-fechar-modal">Fechar</button>
+      </div>
+    </aside>
+
+    <section id="inscricao">
+      <h2>Formulário de Inscrição</h2>
+      <form id="form-inscricao">
+        <input type="text" placeholder="Seu Nome Completo" required>
+        <input type="email" placeholder="Seu E-mail" required>
+        <select id="select-evento" required>
+          <!-- Preenchido via JavaScript -->
+        </select>
+        <button type="submit">Garantir Vaga</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <section id="contato">
+      <h3>Contato</h3>
+      <p>Email: contato@escolafuturo.edu.br | Tel: (11) 99999-9999</p>
+      <p>&copy; 2026 Escola Futuro. Todos os direitos reservados.</p>
+    </section>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
